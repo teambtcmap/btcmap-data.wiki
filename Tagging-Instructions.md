@@ -1,0 +1,53 @@
+# Introduction
+
+BTC Map uses an open source database provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about adding and maintaining some bitcoin-accepting places in your area, you should consider opening an OSM account and submitting your changes via their website.
+
+# Noobs
+
+If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
+
+You can also hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
+
+# Shadowy Supertaggers
+
+Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
+
+Please use the following guidance when editing locations:
+
+## Points, not Ways
+
+Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
+
+## Required tags
+
+`currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
+
+`currency:XBT=no` - This denotes the Bitcoin *currency* **is not** generally accepted, but doesn't specify the supported *payment types*.
+
+## Strongly recommended tags
+
+The following tags drive the behaviour of our apps and so please be as specific as you can when tagging.
+
+`payment:onchain=yes` - Denotes that on-chain payments *are* accepted.
+
+`payment:onchain=no` - Denotes that on-chain payments *are not* accepted.
+
+`payment:lightning=yes` - This denotes that Lightning payments *are* accepted.
+
+`payment:lightning=no` - This denotes that Lightning payments *are not* accepted.
+
+`payment:lightning_contactless=yes` - This denotes that NFC Lightning payments *are* accepted.
+
+`payment:lightning_contactless=no` - This denotes that NFC Lightning payments *are not* accepted.
+
+`survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all data if using this.
+
+## Legacy tags
+
+`payment:bitcoin=yes` - This is a [very popular legacy tag](https://taginfo.openstreetmap.org/tags/payment:bitcoin=yes#overview) implying both `currency:XBT=yes` and `payment:onchain=yes`. You should remove the `payment:bitcoin=yes` tag when adding the `currency:XBT=yes` tag.
+
+`currency:BTC=yes` - This is a [a less popular legacy tag](https://taginfo.openstreetmap.org/tags/currency:BTC=yes#overview), although you should remove it when adding the `currency:XBT=yes` tag.
+
+We still search for these legacy tags for general display in the apps, but we won't be specific on the payment types supported. You should really removing them when updating with the current tagging rules.
+
+Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are encouraged to verify them. Clicking on any place in that list will open the [OSM iD editor](https://learnosm.org/en/beginner/id-editor/#the-id-editor). If the place still exists, modify it using the guidance above. If the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, simply remove the `payment:bitcoin=yes` tag.
