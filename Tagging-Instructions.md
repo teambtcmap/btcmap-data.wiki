@@ -6,6 +6,8 @@ BTC Map uses an open source database provided by [OpenStreetMap](https://www.ope
 
 If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
 
+You can learn more about OSM tagging at the [Beginners Guide](https://wiki.openstreetmap.org/wiki/Beginners%27_guide). We have also made a [walkthrough video](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
+
 You can also hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
 
 # Shadowy Supertaggers
@@ -51,3 +53,11 @@ The following tags drive the behaviour of our apps and so please be as specific 
 We still search for these legacy tags for general display in the apps, but we won't be specific on the payment types supported. You should really removing them when updating with the current tagging rules.
 
 Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are encouraged to verify them. Clicking on any place in that list will open the [OSM iD editor](https://learnosm.org/en/beginner/id-editor/#the-id-editor). If the place still exists, modify it using the guidance above. If the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, simply remove the `payment:bitcoin=yes` tag.
+
+## Other OpenStreetMap tags
+
+OpenStreetMaps is an incredibly flexible platform with tags for a variety of different features.
+
+Here are some useful links that may be useful for your location:
+
+* [Food / Cuisine](https://wiki.openstreetmap.org/wiki/Key:cuisine)
