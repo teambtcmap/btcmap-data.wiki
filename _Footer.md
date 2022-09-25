@@ -1,1 +1,1 @@
-Thanks for contributing to the bitcoin mapping community!
+Thanks for contributing to the bitcoin mapping community
