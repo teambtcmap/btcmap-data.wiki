@@ -1,6 +1,6 @@
 # Introduction
 
-BTC Map uses an open source database provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about adding and maintaining some bitcoin-accepting places in your area, you should consider opening an OSM account and submitting your changes via their website.
+[BTCMap.org](https://btcmap.org)uses an open source dataset provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about supporting bitcoin adoption in your area, you should consider opening an OSM account and contributing to our mission to enable Bitcoiners to easily find places to spend sats anywhere on the planet.
 
 # Noobs
 
@@ -14,13 +14,19 @@ You can also hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq) i
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
+## Contributing
+
+[New locations ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+label%3Alocation-submission+-label%3Aassigned+no%3Aassignee) 🆕
+
+[Oudated info ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22outdated+info%22+-label%3Aassigned+no%3Aassignee) 📍
+
 Please use the following guidance when editing locations:
 
-## Points, not Ways
+### Points, not Ways
 
 Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
 
-## Required tags
+### Required tags
 
 `currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
 
@@ -44,7 +50,7 @@ The following tags drive the behaviour of our apps and so please be as specific 
 
 `survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all data if using this.
 
-## Legacy tags
+### Legacy tags
 
 `payment:bitcoin=yes` - This is a [very popular legacy tag](https://taginfo.openstreetmap.org/tags/payment:bitcoin=yes#overview) implying both `currency:XBT=yes` and `payment:onchain=yes`. You should remove the `payment:bitcoin=yes` tag when adding the `currency:XBT=yes` tag.
 
@@ -54,7 +60,7 @@ We still search for these legacy tags for general display in the apps, but we wo
 
 Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are encouraged to verify them. Clicking on any place in that list will open the [OSM iD editor](https://learnosm.org/en/beginner/id-editor/#the-id-editor). If the place still exists, modify it using the guidance above. If the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, simply remove the `payment:bitcoin=yes` tag.
 
-## Other OpenStreetMap tags
+### Other OpenStreetMap tags
 
 OpenStreetMaps is an incredibly flexible platform with tags for a variety of different features.
 
