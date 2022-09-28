@@ -16,9 +16,13 @@ Once you have an OpenStreetMap account, you can use the [OSM iD web app](https:/
 
 ## Contributing
 
-[New locations ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+label%3Alocation-submission+-label%3Aassigned+no%3Aassignee) 🆕
+Add new locations directly as you see fit or help with the backlog of submissions from the Noob Form at one of the links below:
 
-[Oudated info ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22outdated+info%22+-label%3Aassigned+no%3Aassignee) 📍
+* [New locations ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+label%3Alocation-submission+-label%3Aassigned+no%3Aassignee) 🆕
+
+* [Oudated info ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22outdated+info%22+-label%3Aassigned+no%3Aassignee) 📍
+
+## Tagging Guidance
 
 Please use the following guidance when editing locations:
 
@@ -32,7 +36,7 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 `currency:XBT=no` - This denotes the Bitcoin *currency* **is not** generally accepted, but doesn't specify the supported *payment types*.
 
-## Strongly recommended tags
+### Strongly recommended tags
 
 The following tags drive the behaviour of our apps and so please be as specific as you can when tagging.
 
