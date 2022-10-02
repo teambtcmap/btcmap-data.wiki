@@ -6,7 +6,9 @@
 
 If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
 
-You can learn more about OSM tagging at the [Beginners Guide](https://wiki.openstreetmap.org/wiki/Beginners%27_guide). We have also made a [walkthrough video](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
+If you want to report outdated information on an existing location there is also a [simple form](https://btcmap.org/report-outdated-info) to do that.
+
+You can learn more about OSM tagging in the [Beginners Guide](https://wiki.openstreetmap.org/wiki/Beginners%27_guide). We have also made a [walkthrough video](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
 
 You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
 
