@@ -8,7 +8,13 @@ If you only want to add a few places and you aren't planning to maintain them, t
 
 You can learn more about OSM tagging at the [Beginners Guide](https://wiki.openstreetmap.org/wiki/Beginners%27_guide). We have also made a [walkthrough video](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
 
-You can also hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
+You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
+
+# Communities
+
+If you represent a local Bitcoin community then get in touch ([Twitter](https://twitter.com/BTCMapDotOrg) or [Discord](https://discord.gg/wPqva83uzq)) and we can set you up with a BTCMap.org/community/your-community link.
+
+If you already have a crappy Google Map then we can help with the data import by using our KML parser to speed up data entry. Just get in touch and we'll hook you up.
 
 # Shadowy Supertaggers
 
@@ -20,7 +26,9 @@ Add new locations directly as you see fit or help with the backlog of submission
 
 * [New locations ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+label%3Alocation-submission+-label%3Aassigned+no%3Aassignee) 🆕
 
-* [Oudated info ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22outdated+info%22+-label%3Aassigned+no%3Aassignee) 📍
+* [Outdated info ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22outdated+info%22+-label%3Aassigned+no%3Aassignee) 📍
+
+If you're a serious tagger, please consider joining the [Shadowy Supertagger Team](https://github.com/orgs/teambtcmap/teams/shadowy-supertaggers) on GitHub so you can manage issues.
 
 ## Tagging Guidance
 
