@@ -1,4 +1,4 @@
-# Communities
+## BTC Map Communities
 
 If you represent a local Bitcoin community then get in touch ([Twitter](https://twitter.com/BTCMapDotOrg) or [Discord](https://discord.gg/wPqva83uzq)) and we can set you up with a BTCMap.org/community/your-community link. For example [btcmap.org/community/bitcoin-island-philippines](https://btcmap.org/community/bitcoin-island-philippines).
 
