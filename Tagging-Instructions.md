@@ -36,7 +36,7 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 `currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
 
-`currency:XBT=no` - This denotes the Bitcoin *currency* **is not** generally accepted, but doesn't specify the supported *payment types*.
+`currency:XBT=no` - This denotes the Bitcoin *currency* **is not** generally accepted.
 
 ### Strongly recommended tags
 
