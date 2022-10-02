@@ -10,12 +10,6 @@ You can learn more about OSM tagging at the [Beginners Guide](https://wiki.opens
 
 You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
 
-# Communities
-
-If you represent a local Bitcoin community then get in touch ([Twitter](https://twitter.com/BTCMapDotOrg) or [Discord](https://discord.gg/wPqva83uzq)) and we can set you up with a BTCMap.org/community/your-community link.
-
-If you already have a crappy Google Map then we can help with the data import by using our KML parser to speed up data entry. Just get in touch and we'll hook you up.
-
 # Shadowy Supertaggers
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
