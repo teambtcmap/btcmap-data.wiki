@@ -2,7 +2,7 @@
 
 [BTCMap.org](https://btcmap.org) uses an open source dataset provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about supporting bitcoin adoption in your area, you should consider opening an OSM account and contributing to our mission to enable Bitcoiners to easily find places to spend sats anywhere on the planet.
 
-# Noobs
+# Noobs 🙂 
 
 If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
 
@@ -12,7 +12,7 @@ You can learn more about OSM tagging in the [Beginners Guide](https://wiki.opens
 
 You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
 
-# Shadowy Supertaggers
+# Shadowy Supertaggers 🥷 
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
