@@ -1,9 +1,9 @@
 # Content
 
-## Podcasts
+## Podcasts 🎙️ 
 
 [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
 
-## Videos
+## Videos 📹 
 
 [Leo Weese - Lightning Labs @ Vancouver Bitcoiners](https://youtu.be/5MD_gn1Q8og)
