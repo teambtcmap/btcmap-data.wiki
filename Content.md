@@ -2,8 +2,9 @@
 
 ## Podcasts 🎙️ 
 
-[Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
+- [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
 
 ## Videos 📹 
 
-[Leo Weese - Lightning Labs @ Vancouver Bitcoiners](https://youtu.be/5MD_gn1Q8og)
+- [Leo Weese - Lightning Labs @ Vancouver Bitcoiners](https://youtu.be/5MD_gn1Q8og)
+- [How to create an entry on OpenStreetMap](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html)
