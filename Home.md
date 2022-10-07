@@ -1,4 +1,4 @@
-# Welcome to the BTC Map data wiki!
+# Welcome to the BTC Map data wiki! 🗺️ 
 
 We're on a mission to help Bitcoiners easily find places to spend sats.
 
