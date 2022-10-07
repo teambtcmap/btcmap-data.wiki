@@ -56,7 +56,7 @@ The following tags drive the behaviour of our apps and so please be as specific 
 
 `payment:lightning_contactless=no` - This denotes that NFC Lightning payments *are not* accepted.
 
-`survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all data if using this.
+`survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all other data if you are adding Bitcoin tags to an existing location. Please use the correct ISO date format as shown, and not the retarded American format!
 
 ### Legacy tags
 
