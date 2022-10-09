@@ -1,4 +1,4 @@
-# Payment methods ⚡ 
+# Payment methods ₿
 
 | Method | Accepted | Not accepted | Unknown |
 | :---: | :---: | :---: | :---: |
