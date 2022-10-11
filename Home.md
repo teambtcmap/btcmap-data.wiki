@@ -1,5 +1,5 @@
 ![android-chrome-192x192](https://user-images.githubusercontent.com/85003930/194976734-30ca0991-159d-4e2c-9409-bcce8b4fa3cf.png)
-# Welcome to the BTC Map data wiki! 🗺️ 
+# Welcome to the BTC Map wiki! 🗺️ 
 
 **We're on a mission to help Bitcoiners easily find places to spend sats.**
 
