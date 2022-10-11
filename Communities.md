@@ -8,12 +8,12 @@ You will also get your very own channel on our Discord to talk about all things 
 
 ## Communities 🌎
 
-- [🇵🇭 Bitcoin Island Philippines](https://btcmap.org/community/bitcoin-island-philippines)
-- [🇮🇲 IOM](https://btcmap.org/community/iom)
 - [🇿🇦 Bitcoin Ekasi](https://btcmap.org/community/bitcoin-ekasi)
-- [🇬🇧 London Bitcoin Space](https://btcmap.org/community/london-bitcoin-space)
-- [🇯🇵 Tokyo Citadel](https://btcmap.org/community/tokyo-citadel)
+- [🇵🇭 Bitcoin Island Philippines](https://btcmap.org/community/bitcoin-island-philippines)
+- [🇬🇹 Bitcoin Lake Guatemala](https://btcmap.org/community/bitcoin-lake-guatemala)
 - [🇬🇮 Bitcoin Rock](https://btcmap.org/community/bitcoin-rock)
 - [🇵🇹 Free Madeira](https://btcmap.org/community/free-madeira)
-- [🇬🇹 Bitcoin Lake Guatemala](https://btcmap.org/community/bitcoin-lake-guatemala)
+- [🇮🇲 IOM](https://btcmap.org/community/iom)
+- [🇬🇧 London Bitcoin Space](https://btcmap.org/community/london-bitcoin-space)
 - [🇧🇷 Praia Bitcoin Jeri](https://btcmap.org/community/praia-bitcoin-jeri)
+- [🇯🇵 Tokyo Citadel](https://btcmap.org/community/tokyo-citadel)
