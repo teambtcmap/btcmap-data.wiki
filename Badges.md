@@ -1,0 +1,1 @@
+Here are the various badges Shadowy Supertaggers can earn:
