@@ -11,6 +11,7 @@ You will also get your very own channel on our Discord to talk about all things 
 - [🇿🇦 Bitcoin Ekasi](https://btcmap.org/community/bitcoin-ekasi)
 - [🇵🇭 Bitcoin Island Philippines](https://btcmap.org/community/bitcoin-island-philippines)
 - [🇬🇹 Bitcoin Lake Guatemala](https://btcmap.org/community/bitcoin-lake-guatemala)
+- [🇨🇭 Bitcoin Lausanne](https://btcmap.org/community/bitcoin-lausanne)
 - [🇬🇮 Bitcoin Rock](https://btcmap.org/community/bitcoin-rock)
 - [🇵🇹 Free Madeira](https://btcmap.org/community/free-madeira)
 - [🇮🇲 IOM](https://btcmap.org/community/iom)
