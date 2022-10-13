@@ -20,7 +20,7 @@
 | :---: | :---: |
 | 1 | Whole Tagger |
 | 4 | Segwit |
-| 10 | Small Blocker |
+| 10 | Heartbeat |
 | 21 | Satoshi | 
 | 51 | Longest Chain |
 | 69 | ATH |
