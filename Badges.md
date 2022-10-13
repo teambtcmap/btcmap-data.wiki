@@ -29,7 +29,7 @@
 | 256 | SHA |
 | 0301 | Chancellor |
 | 500 | Legend |
-| 0821 | Forever, Laura | 
+| 0821 | Infinity | 
 | 1000 | Whale |
 | 1984 | Winston |
 | 3110 | Whitepaper |
