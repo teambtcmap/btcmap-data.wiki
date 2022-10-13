@@ -14,7 +14,7 @@
 | Donate to BTC Map | Supporter |
 | Add an avatar to your profile | Hello World |
 
-## Contribution Count 🏅
+## Contributions 🏅
 (Creations, updates, deletions.)
 | Count | Badge |       
 | :---: | :---: |
