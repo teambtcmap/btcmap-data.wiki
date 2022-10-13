@@ -8,7 +8,7 @@
 | The majority of your contributions are updates | Update Maxi | 
 | The majority of your contributions are deletions| Demolition Specialist |
 | Add a tip button to your profile | Lightning Junkie |
-| #1 on the leaderboard | Best in Show |
+| #1 on the leaderboard | Top Tagger |
 | In the top 3 on the leaderboard | Podium |
 | In the top 10 on the leaderboard | High Rank | 
 | Donate to BTC Map | Supporter |
