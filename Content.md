@@ -1,5 +1,3 @@
-# Content
-
 ## Podcasts 🎙️ 
 
 - [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
