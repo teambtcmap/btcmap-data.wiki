@@ -26,7 +26,7 @@
 | 69 | ATH |
 | 100 | Supertagger |
 | 210 | No Bailouts |
-| 256 | SHAron |
+| 256 | SHA |
 | 0301 | Chancellor |
 | 500 | Legend |
 | 0821 | Forever, Laura | 
