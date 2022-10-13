@@ -6,11 +6,11 @@
 | Contribute to BTC Map within the first 3 months | OG Supertagger |
 | The majority of your contributions are creations | Creator |
 | The majority of your contributions are updates | Update Maxi | 
-| The majority of your contributions are deletions| Deletion Specialist |
+| The majority of your contributions are deletions| Demolition Specialist |
 | Add a tip button to your profile | Lightning Junkie |
-| #1 on the leaderboard | Top Tagger |
+| #1 on the leaderboard | Best in Show |
 | In the top 3 on the leaderboard | Podium |
-| In the top ten on the leaderboard | High Rank | 
+| In the top 10 on the leaderboard | High Rank | 
 | Donate to BTC Map | Supporter |
 | Add an avatar to your profile | Hello World |
 
@@ -21,16 +21,19 @@
 | 1 | Whole Tagger |
 | 10 | Small Blocker |
 | 21 | Satoshi | 
-| 50 | Dedicated |
+| 69 | ATH |
 | 100 | Supertagger |
 | 210 | No Bailouts |
+| 256 | SHAron |
+| 0301 | Chancellor |
 | 500 | Legend |
-| 821 | Infinity | 
+| 0821 | Forever, Laura | 
 | 1000 | Whale |
 | 1984 | Winston |
-| 2100 | The Times |
+| 3110 | Whitepaper |
 | 5000 | Shadow |
 | 7777 | Godly |
 | 10000 | Pizza Time |
+| 21M | Hyperbitcoinisation |
 
 If you have an idea for a badge please let us know!
