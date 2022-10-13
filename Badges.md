@@ -19,8 +19,10 @@
 | Count | Badge |       
 | :---: | :---: |
 | 1 | Whole Tagger |
+| 4 | Segwit |
 | 10 | Small Blocker |
 | 21 | Satoshi | 
+| 51 | Longest Chain |
 | 69 | ATH |
 | 100 | Supertagger |
 | 210 | No Bailouts |
