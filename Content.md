@@ -8,3 +8,4 @@
 
 - [Leo Weese - Lightning Labs @ Vancouver Bitcoiners](https://youtu.be/5MD_gn1Q8og)
 - [How to create an entry on OpenStreetMap](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html)
+- [Shout out from Trader University](https://youtu.be/WfCLHbt6vtU)
