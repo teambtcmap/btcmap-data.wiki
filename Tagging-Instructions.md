@@ -14,7 +14,7 @@ You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if 
 
 # Shadowy Supertaggers 🥷 
 
-**Earn badges, sats, and recognition on BTC Map for your contributions. Your efforts will be featured on our latest activity feed, leaderboard, and you will get your very own profile too!**
+**Earn badges, [sats](https://github.com/teambtcmap/btcmap-data/wiki/Lightning-Tips), and recognition on BTC Map for your contributions. Your efforts will be featured on our latest activity feed, leaderboard, and you will get your very own profile too!**
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
