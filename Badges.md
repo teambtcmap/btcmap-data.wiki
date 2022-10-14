@@ -1,4 +1,4 @@
-**You can earn badges for your BTC Map contributions that will be displayed on your profile.**
+**You can earn badges for your BTC Map [contributions](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions) that will be displayed on your profile.**
 
 ## Achievements 🏆
 | Achievement | Badge |
