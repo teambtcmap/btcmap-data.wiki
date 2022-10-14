@@ -6,3 +6,5 @@
 | Lightning | ![image](https://user-images.githubusercontent.com/85003930/193417071-0d94abb1-94ae-45fa-85fb-1b486fc8b81d.png) | ![image](https://user-images.githubusercontent.com/85003930/193417083-5fcc13a7-deb4-4d0c-8c0c-15e9ef874417.png) | ![image](https://user-images.githubusercontent.com/85003930/193417090-dc6b2aaf-b43c-46df-bc0f-819f3654ce5e.png) |
 | Lightning contactless | ![image](https://user-images.githubusercontent.com/85003930/193417129-931362c5-fc0e-4892-aab7-5175fb6d90c3.png) | ![image](https://user-images.githubusercontent.com/85003930/193417143-27f779c0-961b-46fd-ba0c-9af4368b6f26.png) | ![image](https://user-images.githubusercontent.com/85003930/193417140-bb4a9b7b-3361-4445-964f-0d1188e8fba9.png) |
 
+For more information on how these tags work you can check out our [Tagging Instructions](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#required-tags).
+
