@@ -8,7 +8,9 @@ You will also get your very own channel on our Discord to talk about all things 
 
 ## Communities 🌎
 
+- [🇧🇷 Bitcoin Beach Brazil](https://btcmap.org/community/praia-bitcoin-jeri)
 - [🇿🇦 Bitcoin Ekasi](https://btcmap.org/community/bitcoin-ekasi)
+- [🇮🇹 Bitcoin Forum Rome](https://btcmap.org/community/rome-bitcoin-forum)
 - [🇵🇭 Bitcoin Island Philippines](https://btcmap.org/community/bitcoin-island-philippines)
 - [🇬🇹 Bitcoin Lake Guatemala](https://btcmap.org/community/bitcoin-lake-guatemala)
 - [🇨🇭 Bitcoin Lausanne](https://btcmap.org/community/bitcoin-lausanne)
@@ -18,7 +20,5 @@ You will also get your very own channel on our Discord to talk about all things 
 - [🇮🇲 IOM](https://btcmap.org/community/iom)
 - [🇬🇧 London Bitcoin Space](https://btcmap.org/community/london-bitcoin-space)
 - [🇨🇭 Lugano Plan B](https://btcmap.org/community/lugano-plan-b)
-- [🇧🇷 Bitcoin Beach Brazil](https://btcmap.org/community/praia-bitcoin-jeri)
-- [🇮🇹 Bitcoin Forum Rome](https://btcmap.org/community/rome-bitcoin-forum)
 - [🇺🇸 Round Rock Bitcoiners](https://btcmap.org/community/round-rock-bitcoiners)
 - [🇯🇵 Tokyo Citadel](https://btcmap.org/community/tokyo-citadel)
