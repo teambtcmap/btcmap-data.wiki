@@ -8,6 +8,7 @@ You will also get your very own channel on our Discord to talk about all things 
 
 ## Communities 🌎
 
+- [🇵🇹 Algarve](https://btcmap.org/community/algarve)
 - [🇧🇷 Bitcoin Beach Brazil](https://btcmap.org/community/praia-bitcoin-jeri)
 - [🇿🇦 Bitcoin Ekasi](https://btcmap.org/community/bitcoin-ekasi)
 - [🇮🇹 Bitcoin Forum Rome](https://btcmap.org/community/rome-bitcoin-forum)
