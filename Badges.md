@@ -27,9 +27,9 @@
 | 100 | Supertagger |
 | 210 | No Bailouts |
 | 256 | SHA |
-| 0301 | Chancellor |
+| 301 | Chancellor |
 | 500 | Legend |
-| 0821 | Infinity | 
+| 821 | Infinity | 
 | 1000 | Whale |
 | 1984 | Winston |
 | 3110 | Whitepaper |
