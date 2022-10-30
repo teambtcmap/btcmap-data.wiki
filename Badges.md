@@ -3,16 +3,16 @@
 ## Achievements 🏆
 | Achievement | Badge |
 | :---: | :---: |
-| #1 on the leaderboard | Top Tagger |
-| In the top 3 on the leaderboard | Podium |
-| In the top 10 on the leaderboard | High Rank | 
-| Contribute to BTC Map within the first 3 months | OG Supertagger |
-| Add a tip button to your profile | Lightning Junkie |
-| Add an avatar to your profile | Hello World |
+| Donate to BTC Map | Supporter |
 | The majority of your contributions are creations | Creator |
 | The majority of your contributions are updates | Update Maxi | 
 | The majority of your contributions are deletions| Demolition Specialist |
-| Donate to BTC Map | Supporter |
+| Add an avatar to your profile | Hello World |
+| Add a tip button to your profile | Lightning Junkie |
+| Contribute to BTC Map within the first 3 months | OG Supertagger |
+| In the top 10 on the leaderboard | High Rank | 
+| In the top 3 on the leaderboard | Podium |
+| #1 on the leaderboard | Top Tagger |
 
 ## Contributions 🏅
 (Creations, updates, deletions.)
