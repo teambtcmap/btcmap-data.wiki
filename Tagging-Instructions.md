@@ -20,7 +20,7 @@ Once you have an OpenStreetMap account, you can use the [OSM iD web app](https:/
 
 ## Contributing
 
-Add new locations directly as you see fit or help with the backlog of submissions from the Noob Form at one of the links below:
+Add new or update existing locations directly as you see fit or help with the backlog of submissions from the Noob Form at one of the links below:
 
 * [New locations ready for Shadowy Supertaggers](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+label%3Alocation-submission+-label%3Aassigned+no%3Aassignee) 🆕
 
