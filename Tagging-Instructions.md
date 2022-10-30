@@ -6,7 +6,7 @@
 
 If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
 
-If you want to report outdated information on an existing location there is also a [simple form](https://btcmap.org/report-outdated-info) to do that.
+If you want to verify information on an existing location there is also a [simple form](https://btcmap.org/verify-location) to do that.
 
 You can learn more about OSM tagging in the [Beginners Guide](https://wiki.openstreetmap.org/wiki/Beginners%27_guide). We have also made a [walkthrough video](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
 
