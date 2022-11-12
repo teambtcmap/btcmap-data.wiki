@@ -1,0 +1,14 @@
+## Bitcoin projects integrating with BTC Map 🙏
+
+### Ways to integrate:
+1. API
+2. Embed
+3. Payment buttons
+
+## Projects
+- [coinos](https://coinos.io/)
+- [Wallet of Satoshi](https://www.walletofsatoshi.com/)
+- [Pouch](https://pouch.ph/)
+- [Bolt Card](https://www.boltcard.org/)
+
+**Have you integrated with BTC Map? Let us know!**
