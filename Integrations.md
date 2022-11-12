@@ -1,6 +1,6 @@
 ## Bitcoin projects integrating with BTC Map 🙏
 
-### Ways to integrate:
+### Ways to integrate
 1. API
 2. Embed
 3. Payment buttons
