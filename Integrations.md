@@ -5,7 +5,7 @@
 2. Embed
 3. Payment buttons
 
-## Projects
+### Projects
 - [coinos](https://coinos.io/)
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/)
 - [Pouch](https://pouch.ph/)
