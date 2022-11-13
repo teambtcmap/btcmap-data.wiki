@@ -9,3 +9,11 @@
 [OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
 
 [Best practices](https://wiki.openstreetmap.org/wiki/Good_practice)
+
+[Verifiability](https://wiki.openstreetmap.org/wiki/Verifiability)
+
+[Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
+
+[Spam](https://wiki.openstreetmap.org/wiki/Spam)
+
+[Abuse](https://wiki.openstreetmap.org/wiki/Abuse)
