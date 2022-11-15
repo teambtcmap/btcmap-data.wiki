@@ -17,3 +17,5 @@
 [Spam](https://wiki.openstreetmap.org/wiki/Spam)
 
 [Abuse](https://wiki.openstreetmap.org/wiki/Abuse)
+
+[Automated Edits](https://wiki.openstreetmap.org/wiki/Automated_Edits)
