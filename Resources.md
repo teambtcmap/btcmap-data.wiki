@@ -19,3 +19,5 @@
 [Abuse](https://wiki.openstreetmap.org/wiki/Abuse)
 
 [Automated Edits](https://wiki.openstreetmap.org/wiki/Automated_Edits)
+
+[Automated Edits - Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct)
