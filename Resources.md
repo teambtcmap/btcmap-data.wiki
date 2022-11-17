@@ -23,3 +23,5 @@
 [Automated Edits - Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct)
 
 [Imports](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
+
+[Good Changeset Comments](https://wiki.openstreetmap.org/wiki/Good_changeset_comments)
