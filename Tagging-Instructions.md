@@ -2,6 +2,12 @@
 
 [BTCMap.org](https://btcmap.org) uses an open source dataset provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about supporting bitcoin adoption in your area, you should consider opening an OSM account and contributing to our mission to enable Bitcoiners to easily find places to spend sats anywhere on the planet.
 
+# Copyright Notice
+
+https://www.openstreetmap.org/copyright
+
+> OSM contributors are reminded never to add data from any copyrighted sources (e.g. Google Maps or printed maps) without explicit permission from the copyright holders. 
+
 # Noobs 🙂 
 
 If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
