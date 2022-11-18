@@ -46,7 +46,7 @@ Our main goal is to provide public with an accurate data and locals know best. P
 - Direct phone/email/social media survey.
 - Various online sources (be careful about [copyright infringement](https://www.openstreetmap.org/copyright/), not all online data is up for grabs! The official website of the merchant is usually the best online source.).
 
-Relying on place submission alone is strongly discouraged, we don't want any spam on vandalism in our data set.
+Relying on a place submission alone is strongly discouraged since it's just a hint from a random person we know nothing about, and we don't want any spam on vandalism in our data set.
 
 ### Points, not Ways
 
