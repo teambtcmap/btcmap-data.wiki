@@ -38,11 +38,21 @@ If you're a serious tagger, please consider joining the [Shadowy Supertagger Tea
 
 Please use the following guidance when editing locations:
 
+### Physical Verification and Local Knowledge
+
+Our main goal is to provide public with an accurate data and locals know best. Please try to prioritize things with close physical proximity to you. Make sure that you're relying on the most accurate data, such as:
+
+- On-site survey.
+- Direct phone/email/social media survey.
+- Various online sources (be careful about [copyright infringement](https://www.openstreetmap.org/copyright/), not all online data is up for grabs! The official website of the merchant is usually the best online source.).
+
+Relying on place submission alone is strongly discouraged, we don't want any spam on vandalism in our data set.
+
 ### Points, not Ways
 
-Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
+Please tag _points_ and not _ways_. If ways already exist, do not create any additional points and tag the existing ways instead.
 
-### Required tags
+### Required Tags
 
 `currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
 
@@ -50,7 +60,7 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 ### Strongly recommended tags
 
-The following tags drive the behaviour of our apps and so please be as specific as you can when tagging.
+The following tags drive the behavior of our apps and so please be as specific as you can when tagging.
 
 `payment:onchain=yes` - Denotes that on-chain payments *are* accepted.
 
@@ -66,7 +76,7 @@ The following tags drive the behaviour of our apps and so please be as specific 
 
 `survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all other data if you are adding Bitcoin tags to an existing location. Please use the correct ISO date format as shown, and not the American format!
 
-### Legacy tags
+### Legacy Tags
 
 `payment:bitcoin=yes` - This is a [very popular legacy tag](https://taginfo.openstreetmap.org/tags/payment:bitcoin=yes#overview) implying both `currency:XBT=yes` and `payment:onchain=yes`. You should remove the `payment:bitcoin=yes` tag when adding the `currency:XBT=yes` tag.
 
