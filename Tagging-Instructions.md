@@ -48,10 +48,6 @@ Our main goal is to provide public with an accurate data and locals know best. P
 
 Relying on a place submission alone is strongly discouraged since it's just a hint from a random person we know nothing about, and we don't want any spam on vandalism in our data set.
 
-### Points, not Ways
-
-Please tag _points_ and not _ways_. If ways already exist, do not create any additional points and tag the existing ways instead.
-
 ### Required Tags
 
 `currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
