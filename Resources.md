@@ -12,7 +12,7 @@
 
 [Automated Edits - Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct)
 
-[Best practices](https://wiki.openstreetmap.org/wiki/Good_practice)
+[Best Practices](https://wiki.openstreetmap.org/wiki/Good_practice)
 
 [Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
 
