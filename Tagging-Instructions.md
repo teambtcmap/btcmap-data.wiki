@@ -20,7 +20,7 @@ You can also slide into the [BTC Map Discord](https://discord.gg/wPqva83uzq) if 
 
 # Shadowy Supertaggers 🥷 
 
-**Earn [badges](https://btcmap.org/badges), [sats](https://github.com/teambtcmap/btcmap-data/wiki/Lightning-Tips) and recognition on BTC Map for your contributions. Your efforts will be featured on our [Activity Feed](https://btcmap.org/activity), [Leaderboard](https://btcmap.org/leaderboard) and you will get your very own [Tagger Profile](https://btcmap.org/tagger/16971158) too!**
+Earn [badges](https://btcmap.org/badges), [sats](https://github.com/teambtcmap/btcmap-data/wiki/Lightning-Tips) and recognition on BTC Map for your contributions. Your efforts will be featured on our [Activity Feed](https://btcmap.org/activity), [Leaderboard](https://btcmap.org/leaderboard) and you will get your very own [Tagger Profile](https://btcmap.org/tagger/16971158) too!
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
