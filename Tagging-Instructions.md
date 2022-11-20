@@ -105,6 +105,8 @@ Here are some useful links that may be useful for your location:
 * [Opening Hours](https://wiki.openstreetmap.org/wiki/Key:opening_hours)
 * [Food / Cuisine](https://wiki.openstreetmap.org/wiki/Key:cuisine)
 
+It is easy to look up all the available tags and their use-cases in the OSM [Wiki](https://wiki.openstreetmap.org/wiki/Main_Page).
+
 ### Changeset Comments
 
 Every edit on OpenStreetMap has the option to add a changeset comment. This is an important way for other OSM contributors to get a quick idea of what the edit contained. You can include a short description of your changes in this field. Additionally, another OSM contributor may ask a question for clarification about one of your edits. You should receive an e-mail notification when this happens. Please make an effort to respond to any non-frivolous and respectful questions.
