@@ -10,7 +10,7 @@ https://www.openstreetmap.org/copyright
 
 # Noobs 🙂 
 
-If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so please consider learning how to add and edit data on OSM yourself if you have time to do so.
+If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so please consider learning how to add and edit data on OSM yourself if you have time.
 
 If you want to verify information on an existing location there is also a [simple form](https://btcmap.org/verify-location) to do that.
 
