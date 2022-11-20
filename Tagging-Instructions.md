@@ -41,7 +41,7 @@ Please use the following guidance when editing locations:
 Our main goal is to provide the public with an accurate data-set and locals know best. Please try to prioritize locations with close physical proximity to you. Make sure that you're relying on the most accurate data, such as:
 
 - On-site survey.
-- Direct phone/email/social media survey.
+- Direct phone/email ([e.g.](https://github.com/teambtcmap/btcmap-data/wiki/Verifying-Locations))/social media survey.
 - Various online sources (be careful about [copyright](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#copyright)), not all online data is free to use! The official website of the merchant is usually the best online source.
 
 Relying on a form submission without any additional checks is discouraged. An extra step of due diligence should be taken to ensure we are adding accurate data to OpenStreetMap and being good stewards of the database.
