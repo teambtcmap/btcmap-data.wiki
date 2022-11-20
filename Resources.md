@@ -30,10 +30,16 @@
 
 [Organised Editing - BTC Map](https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/BTCMap)
 
-[OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
-
 [Source](https://wiki.openstreetmap.org/wiki/Key:source)
 
 [Spam](https://wiki.openstreetmap.org/wiki/Spam)
 
 [Verifiability](https://wiki.openstreetmap.org/wiki/Verifiability)
+
+### Wiki
+
+[https://wiki.openstreetmap.org/wiki/Main_Page](https://wiki.openstreetmap.org/wiki/Main_Page)
+
+### Community Forum
+
+[https://community.openstreetmap.org/](https://community.openstreetmap.org/)
