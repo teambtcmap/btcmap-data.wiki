@@ -20,6 +20,8 @@
 
 [Imports](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
 
+[Licence Compatibility](https://wiki.osmfoundation.org/wiki/Licence/Licence_Compatibility)
+
 [OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
 
 [Source](https://wiki.openstreetmap.org/wiki/Key:source)
