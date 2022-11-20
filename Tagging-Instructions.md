@@ -102,6 +102,7 @@ OpenStreetMaps is an incredibly flexible platform with tags for a variety of dif
 
 Here are some useful links that may be useful for your location:
 
+* [Opening Hours](https://wiki.openstreetmap.org/wiki/Key:opening_hours)
 * [Food / Cuisine](https://wiki.openstreetmap.org/wiki/Key:cuisine)
 
 ### Changeset Comments
