@@ -14,6 +14,8 @@
 
 [Best Practices](https://wiki.openstreetmap.org/wiki/Good_practice)
 
+[Bitcoin (OSM)](https://wiki.openstreetmap.org/wiki/Bitcoin)
+
 [Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
 
 [Data Working Group](https://wiki.osmfoundation.org/wiki/Data_Working_Group)
