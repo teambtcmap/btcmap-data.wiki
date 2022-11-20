@@ -26,6 +26,10 @@
 
 [Licence Compatibility](https://wiki.osmfoundation.org/wiki/Licence/Licence_Compatibility)
 
+[Organised Editing Guidelines](https://wiki.osmfoundation.org/wiki/Organised_Editing_Guidelines)
+
+[Organised Editing - BTCMap](https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/BTCMap)
+
 [OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
 
 [Source](https://wiki.openstreetmap.org/wiki/Key:source)
