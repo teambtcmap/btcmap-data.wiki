@@ -2,7 +2,7 @@
 
 [BTCMap.org](https://btcmap.org) uses an open source dataset provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about supporting bitcoin adoption in your area, you should consider opening an OSM account and contributing to our mission to enable Bitcoiners to easily find places to spend sats anywhere on the planet.
 
-# Copyright Notice
+# Copyright
 
 https://www.openstreetmap.org/copyright
 
