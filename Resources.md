@@ -6,22 +6,24 @@
 
 ## OpenStreetMap Resources 📚
 
-[OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
-
-[Best practices](https://wiki.openstreetmap.org/wiki/Good_practice)
-
-[Verifiability](https://wiki.openstreetmap.org/wiki/Verifiability)
-
-[Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
-
-[Spam](https://wiki.openstreetmap.org/wiki/Spam)
-
 [Abuse](https://wiki.openstreetmap.org/wiki/Abuse)
 
 [Automated Edits](https://wiki.openstreetmap.org/wiki/Automated_Edits)
 
 [Automated Edits - Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct)
 
-[Imports](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
+[Best practices](https://wiki.openstreetmap.org/wiki/Good_practice)
+
+[Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
 
 [Good Changeset Comments](https://wiki.openstreetmap.org/wiki/Good_changeset_comments)
+
+[Imports](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
+
+[OSM Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
+
+[Source](https://wiki.openstreetmap.org/wiki/Key:source)
+
+[Spam](https://wiki.openstreetmap.org/wiki/Spam)
+
+[Verifiability](https://wiki.openstreetmap.org/wiki/Verifiability)
