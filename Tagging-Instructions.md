@@ -108,7 +108,7 @@ Here are some useful links that may be useful for your location:
 
 Every edit on OpenStreetMap has the option to add a changeset comment. This is an important way for other OSM contributors to get a quick idea of what the edit contained. You can include a short description of your changes in this field. Additionally, another OSM contributor may ask a question for clarification about one of your edits. You should receive an e-mail notification when this happens. Please make an effort to respond to any non-frivolous and respectful questions.
 
-**Please include the #btcmap hashtag in your changeset comments so that the activity is associated with our initiative.**
+**Please include the `#btcmap` hashtag in your changeset comments so that the activity is associated with our initiative.**
 
 ## Completing Issue's
 
