@@ -16,6 +16,8 @@
 
 [Cryptocurrency](https://wiki.openstreetmap.org/wiki/Cryptocurrency)
 
+[Data Working Group](https://wiki.osmfoundation.org/wiki/Data_Working_Group)
+
 [Good Changeset Comments](https://wiki.openstreetmap.org/wiki/Good_changeset_comments)
 
 [Imports](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
