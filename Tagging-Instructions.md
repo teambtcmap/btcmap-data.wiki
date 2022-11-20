@@ -48,6 +48,10 @@ Our main goal is to provide the public with an accurate data-set and locals know
 
 Relying on a form submission without any additional checks is discouraged. An extra step of due diligence should be taken to ensure we are adding accurate data to OpenStreetMap and being good stewards of the database.
 
+### Double-check Coordinates
+
+If taking on issues submitted from the Add Location form, you can and should make adjustments to the exact pin location IF you notice it is incorrect. The person submitting the location will not be a mapping expert and that it ok - this is where the extra validation by the Supertagger can help improve the data accuracy. Any submissions with completely invalid locations (like in the middle of the ocean) can be closed as not-planned with the reason provided in a comment. 
+
 ### Points, not Ways
 
 Please tag _points_ and not _ways_. If ways already exist, do not create any additional points and tag the existing ways instead. More information on element types can be found [here](https://wiki.openstreetmap.org/wiki/Elements).
@@ -95,3 +99,7 @@ OpenStreetMaps is an incredibly flexible platform with tags for a variety of dif
 Here are some useful links that may be useful for your location:
 
 * [Food / Cuisine](https://wiki.openstreetmap.org/wiki/Key:cuisine)
+
+## Completing Issue's
+
+After you have added or edited a location on OpenStreetMap and before closing the issue as complete in this data repository, it is good practice to leave a comment listing any additional steps you took to verify the accuracy of the data. Please also paste a link to the location on OSM so others can reference it and provide additional comments if necessary.
