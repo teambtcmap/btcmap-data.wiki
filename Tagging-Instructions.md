@@ -34,8 +34,6 @@ Add new or update existing locations directly as you see fit or help with the ba
 
 If you're a serious tagger, please consider joining the [Shadowy Supertagger Team](https://github.com/orgs/teambtcmap/teams/shadowy-supertaggers) on GitHub so you can manage issues. We also have a Supertagger [Discord](https://discord.gg/f88bzkDA4u) channel.
 
-## Tagging Guidance
-
 Please use the following guidance when editing locations:
 
 ### Physical Verification and Local Knowledge
@@ -51,6 +49,8 @@ Relying on a form submission without any additional checks is discouraged. An ex
 ### Double-check Coordinates
 
 If taking on issues submitted from the Add Location form, you can and should make adjustments to the exact pin location IF you notice it is incorrect. The person submitting the location will not be a mapping expert and that it ok - this is where the extra validation by the Supertagger can help improve the data accuracy. Any submissions with completely invalid locations (like in the middle of the ocean) can be closed as not-planned with the reason provided in a comment. 
+
+## Tagging Guidance
 
 ### Points, not Ways
 
