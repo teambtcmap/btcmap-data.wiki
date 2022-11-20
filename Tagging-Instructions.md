@@ -100,6 +100,10 @@ Here are some useful links that may be useful for your location:
 
 * [Food / Cuisine](https://wiki.openstreetmap.org/wiki/Key:cuisine)
 
+### Changeset Comments
+
+Every edit on OpenStreetMap has the option to add a changeset comment. This is an important way for other OSM contributors to get a quick idea of what the edit contained. You can include a short description of your changes in this field. Additionally, another OSM contributor may ask a question for clarification about one of your edits. You should receive an e-mail notification when this happens. Please make an effort to respond to any non-frivolous and respectful questions.
+
 ## Completing Issue's
 
 After you have added or edited a location on OpenStreetMap and before closing the issue as complete in this data repository, it is good practice to leave a comment listing any additional steps you took to verify the accuracy of the data. Please also paste a link to the location on OSM so others can reference it and provide additional comments if necessary.
