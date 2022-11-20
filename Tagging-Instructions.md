@@ -40,17 +40,17 @@ Please use the following guidance when editing locations:
 
 ### Physical Verification and Local Knowledge
 
-Our main goal is to provide public with an accurate data and locals know best. Please try to prioritize things with close physical proximity to you. Make sure that you're relying on the most accurate data, such as:
+Our main goal is to provide the public with an accurate data-set and locals know best. Please try to prioritize locations with close physical proximity to you. Make sure that you're relying on the most accurate data, such as:
 
 - On-site survey.
 - Direct phone/email/social media survey.
-- Various online sources (be careful about [copyright infringement](https://www.openstreetmap.org/copyright/), not all online data is up for grabs! The official website of the merchant is usually the best online source.).
+- Various online sources (be careful about [copyright](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#copyright)), not all online data is free to use! The official website of the merchant is usually the best online source.
 
-Relying on a place submission alone is strongly discouraged since it's just a hint from a random person we know nothing about, and we don't want any spam on vandalism in our data set.
+Relying on a form submission without any additional checks is discouraged. An extra step of due diligence should be taken to ensure we are adding accurate data to OpenStreetMap and being good stewards of the database.
 
 ### Points, not Ways
 
-Please tag _points_ and not _ways_. If ways already exist, do not create any additional points and tag the existing ways instead.
+Please tag _points_ and not _ways_. If ways already exist, do not create any additional points and tag the existing ways instead. More information on element types can be found [here](https://wiki.openstreetmap.org/wiki/Elements).
 
 ### Required Tags
 
