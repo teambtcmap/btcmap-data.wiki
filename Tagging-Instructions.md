@@ -82,11 +82,11 @@ The following tags drive the behavior of our apps and so please be as specific a
 
 `payment:lightning_contactless=no` - This denotes that NFC Lightning payments *are not* accepted.
 
-`survey:date=yyyy-mm-dd` - Use this tag when the location has been physically verified in person by you. Please use the correct ISO date format as shown.
-
 `check_date=yyyy-mm-dd` - Use this tag when the location has been verified with local knowledge or extrapolation. Please use the correct ISO date format as shown.
 
-You can also reduce the scope of the information checked by using `check_date:currency:XBT=yyyy-mm-dd` if, for example, you had only checked the bitcoin tags. There is no need to add these for individual payment tags.
+`check_date:currency:XBT=yyyy-mm-dd` - You can reduce the scope of the information checked by using this tag. For example, if you had only checked the bitcoin tags. Please use the correct ISO date format as shown.
+
+`survey:date=yyyy-mm-dd` - Use this tag when the location has been physically verified in person by you. Please use the correct ISO date format as shown.
 
 You should verify all the present tags (if possible) when you are adding Bitcoin tags to an existing location.
 
