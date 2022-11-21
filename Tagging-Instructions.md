@@ -113,6 +113,6 @@ Every edit on OpenStreetMap has the option to add a changeset comment. This is a
 
 Please include the `#btcmap` hashtag in your changeset comments so that the activity is associated with our initiative.
 
-## Completing Issue's
+## Completing Issues
 
-After you have added or edited a location on OpenStreetMap and before closing the issue as complete in this data repository, it is good practice to leave a comment listing any additional steps you took to verify the accuracy of the data. Please also paste a link to the location on OSM so others can reference it and provide additional comments if necessary.
+After you have added or edited a location on OpenStreetMap and before closing the GH Issue as complete, it is good practice to leave a comment listing any additional steps you took to verify the accuracy of the data. Please also paste a link to the changeset on OSM so others can reference it and provide additional comments if necessary.
