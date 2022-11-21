@@ -86,7 +86,7 @@ The following tags drive the behavior of our apps and so please be as specific a
 
 `check_date=yyyy-mm-dd` - Use this tag when the location has been verified with local knowledge or extrapolation. Please use the correct ISO date format as shown.
 
-You can also reduce the scope of the information checked by using `check_date:payment=yyyy-mm-dd` if, for example, you had only checked the payment tags. There is no need to add these for individual payment tags.
+You can also reduce the scope of the information checked by using `check_date:currency:XBT=yyyy-mm-dd` if, for example, you had only checked the bitcoin tags. There is no need to add these for individual payment tags.
 
 You should verify all the present tags (if possible) when you are adding Bitcoin tags to an existing location.
 
