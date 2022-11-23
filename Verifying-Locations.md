@@ -2,7 +2,7 @@
 
 Does a location accept bitcoin? 
 
-You can check this in a number of ways:
+You can verify this in a number of ways:
 - visit the location in person
 - phone the location 
 - check their website or other online sources
