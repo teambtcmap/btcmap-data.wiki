@@ -3,12 +3,12 @@
 Does a location accept bitcoin? 
 
 You can check this in a number of ways:
-- by visiting the location in person
-- phoning the location 
-- checking their website or other online sources
-- asking a local in the area
+- visit the location in person
+- phone the location 
+- check their website or other online sources
+- ask a local in the area
 - contact via social media
-- sending them an email
+- send them an email
 
 Below is an email template for the UK that you can use as a starting point and adapt it to contain correct information about your own local area.
 
