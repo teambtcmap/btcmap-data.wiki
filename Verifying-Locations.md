@@ -6,7 +6,8 @@ You can check this in a number of ways:
 - by visiting the location in person
 - phoning the location 
 - checking their website or other online sources
-- or even sending them an email
+- asking a local in the area
+- sending them an email
 
 Below is an email template for the UK that you can use as a starting point and adapt it to contain correct information about your own local area.
 
