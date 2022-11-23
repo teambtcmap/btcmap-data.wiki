@@ -1,6 +1,6 @@
 ## Verify, don't trust. 🕵️
 
-If a location has a `Survey Date` that has not been updated in over a year it would be good to verify that the bitcoin acceptance information is still correct. 
+Does a location accept bitcoin? 
 
 You can do this in a number of ways:
 - by visiting the location in person
