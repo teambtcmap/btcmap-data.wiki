@@ -10,3 +10,4 @@
 - [Bill on Bitcoin Island - Shadowy Supertagger](https://drive.google.com/file/d/178Md7XS4Sk_R0xLYRftEf9C9-346jjZe/view)
 - [WHY ARE WE BULLISH? HodlSolo, James Dewar, Christopher Gordon, Peter Rounce](https://youtu.be/Lco16m3tWP8) (BTC Map content starts at 1:20:00)
 - [BOLT.FUN Legends of Lightning Pitch - Nathan Day](https://www.canva.com/design/DAFSsnNBZB0/zSwnN3krgzwonsq0K127xQ/view)
+- [BTCMap.org - secondl1ght - Adopting Bitcoin Day 2 - Solutions Stage](https://youtu.be/BzdKSgT17pQ)
