@@ -11,4 +11,9 @@
 - [Pouch](https://pouch.ph/)
 - [Bolt Card](https://www.boltcard.org/)
 
+### Featured on
+- [Alby](https://getalby.com/)
+- [BOLT.FUN](https://makers.bolt.fun/project/btcmap)
+- [Lightsats](https://lightsats.com/guide/spend)
+
 **Have you integrated with BTC Map? Let us know!**
