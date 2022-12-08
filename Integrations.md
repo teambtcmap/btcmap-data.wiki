@@ -10,6 +10,7 @@
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/)
 - [Pouch](https://pouch.ph/)
 - [Bolt Card](https://www.boltcard.org/)
+- [Galoy](https://galoy.io/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
