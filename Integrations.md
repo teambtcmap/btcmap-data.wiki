@@ -16,4 +16,4 @@
 - [BOLT.FUN](https://makers.bolt.fun/project/btcmap)
 - [Lightsats](https://lightsats.com/guide/spend)
 
-**Have you integrated with BTC Map? Let us know!**
+**Have you integrated or featured BTC Map? Let us know!**
