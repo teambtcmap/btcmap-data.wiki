@@ -16,5 +16,6 @@
 - [Alby](https://getalby.com/)
 - [BOLT.FUN](https://makers.bolt.fun/project/btcmap)
 - [Lightsats](https://lightsats.com/guide/spend)
+- [Geyser](https://geyser.fund/projects/btcmap)
 
 **Have you integrated or featured BTC Map? Let us know!**
