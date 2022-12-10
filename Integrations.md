@@ -17,6 +17,7 @@
 - [BOLT.FUN](https://makers.bolt.fun/project/btcmap)
 - [Lightsats](https://lightsats.com/guide/spend)
 - [Lightning Landscape](https://www.lightning-landscape.net/projects?modal=projectDetails&params=JTdCJTIycHJvamVjdElkJTIyJTNBJTIycmVjbHRBVGliNUI1Wm1vUm8lMjIlN0Q%3D)
+- [Minds Studio](https://mindsstudio.com/projects/adopting-bitcoin/)
 - [Geyser](https://geyser.fund/projects/btcmap)
 
 **Have you integrated or featured BTC Map? Let us know!**
