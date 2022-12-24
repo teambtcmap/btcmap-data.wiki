@@ -13,6 +13,7 @@
 - [BTCMap.org - secondl1ght - Adopting Bitcoin Day 2 - Solutions Stage](https://youtu.be/BzdKSgT17pQ)
 - [Legends Of Lightning: Global Adoption Finals 🧡](https://youtu.be/fCPf7m8f_9U?t=1h41m4s) (BTC Map content starts at 1:41:04)
 
-## Blogs 🖋️
+## Blogs / Articles 🖋️
 
 - [Web developers are lightning app developers - Alby](https://blog.getalby.com/web-developers-are-lightning-app-developers/)
+- [Lightning Network Empowers Bitcoin To Become The Currency Of The Future - Forbes](https://www.forbes.com/sites/rogerhuang/2022/12/23/lightning-network-empowers-bitcoin-to-become-the-currency-of-the-future/?sh=4090bc55141d)
