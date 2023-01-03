@@ -8,7 +8,7 @@ You can add your add a community here: [Add Community](https://btcmap.org/commun
 
 * Helping to on-board new plebs to Bitcoin
 
-* Maintaining the merchants accepting bitcoin in your area. This means periodically verifying merchant details and making sure they are up-to-date on OpenStreetMap.
+* Maintaining the merchants accepting bitcoin in your area. This means periodically [verifying](Verifying-Locations) merchant details and making sure they are up-to-date on OpenStreetMap.
 
 * Helping to on-board new merchants to Bitcoin. We have a selection of resources here to help: [Onboarding Merchants](https://github.com/teambtcmap/btcmap-data/wiki/Onboarding-Merchants).
 
