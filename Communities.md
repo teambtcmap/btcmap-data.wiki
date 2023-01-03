@@ -4,6 +4,8 @@ They are hubs of activity that connect local bitcoiners with each other and with
 
 You can add your add a community [here](https://btcmap.org/communities/add). Other useful links are the communities [directory](https://btcmap.org/communities) and [leaderboard](https://btcmap.org/communities/leaderboard).
 
+Each community gets their own page to track progress on BTC Map. You will receive a Grade based on your number of Up-To-Date locations. We provide all the metrics and data visualization needed to ensure you can maintain a high quality community in the bitcoin mapping context.
+
 Bitcoin mapping communities maintain their local datasets and strive to have the most accurate information. Take ownership of your local data and help drive adoption. Bitcoin communities are the spark that ignites the movement. Join your friends and have fun!
 
 ## Community Responsibilities 🧡
