@@ -16,7 +16,7 @@ You can jump the queue by adding the location yourself in OpenStreetMap. Instruc
 
 ## How long does is take to add a Community?
 
-That depends on how busy our core team is as it's currently a manual tasks. Usually a few weeks maximum.
+That depends on how busy our core team is, usually a few weeks maximum.
 
 [Here](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-submission) is a list of all open location submissions.
 
