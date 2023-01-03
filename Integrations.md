@@ -6,7 +6,7 @@
 3. Payment buttons
 
 ### Projects
-- [coinos](https://coinos.io/)
+- [Coinos](https://coinos.io/)
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/)
 - [Pouch](https://pouch.ph/)
 - [Bolt Card](https://www.boltcard.org/)
