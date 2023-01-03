@@ -12,5 +12,5 @@ For more information on how these tags work you can check out our [Tagging Instr
 
 ![image](https://user-images.githubusercontent.com/85003930/197315020-93bd8465-093b-42c1-af02-0eca4c0eb74a.png)
 
-Locations with a **Survey Date** that is less than one year old will have a verified checkmark indicating that the information is most likely up-to-date. If you visit a location and are able to pay with bitcoin it is best practice to update the `survey:date`, `check_date`, or `check_date:currency:XBT` tag yourself. More information on which tag to use can be found [here](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#strongly-recommended-tags). Thanks for contributing to bitcoin open mapping!
+Locations with a **Survey Date** that is less than one year old will have a verified checkmark indicating that the information is most likely up-to-date. If you visit a location and are able to pay with bitcoin it is best practice to update the `survey:date`, `check_date`, or `check_date:currency:XBT` tag yourself. More information on which tag to use can be found [here](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#verified-tags---more-information). Thanks for contributing to bitcoin open mapping!
 
