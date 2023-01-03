@@ -14,5 +14,5 @@ Bitcoin mapping communities maintain their local datasets and strive to have the
 
 * Maintain the merchants accepting bitcoin in your area. This means periodically [verifying](https://github.com/teambtcmap/btcmap-data/wiki/Verifying-Locations) merchant details and making sure they are up-to-date on OpenStreetMap. See [verified tags](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#verified-tags---more-information) and the [map legend](https://github.com/teambtcmap/btcmap-data/wiki/Map-Legend#verified) for more details.
 
-* Help onboard new merchants to bitcoin and add them to the map. We have a selection of resources [here](https://github.com/teambtcmap/btcmap-data/wiki/Onboarding-Merchants).
+* Help [onboard](https://github.com/teambtcmap/btcmap-data/wiki/Onboarding-Merchants) new merchants to bitcoin and add them to the map. We have a selection of resources.
 
