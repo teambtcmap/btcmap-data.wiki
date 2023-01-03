@@ -62,9 +62,9 @@ Please tag _points_ and not _ways_. If ways already exist, do not create any add
 
 ### Required Tags
 
-`currency:XBT=yes` - This denotes the Bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
+`currency:XBT=yes` - This denotes the bitcoin *currency* **is** generally accepted, but doesn't specify the supported *payment types*.
 
-`currency:XBT=no` - This denotes the Bitcoin *currency* **is not** generally accepted.
+`currency:XBT=no` - This denotes the bitcoin *currency* **is not** generally accepted.
 
 ### Strongly recommended tags
 
@@ -82,13 +82,15 @@ The following tags drive the behavior of our apps and so please be as specific a
 
 `payment:lightning_contactless=no` - This denotes that NFC Lightning payments *are not* accepted.
 
+#### Verified tags - [more information](https://github.com/teambtcmap/btcmap-data/wiki/Map-Legend#verified)
+
 `survey:date=yyyy-mm-dd` - Use this tag when the location has been physically verified in person by you. Please use the correct ISO date format as shown.
 
 `check_date=yyyy-mm-dd` - Use this tag when the location has been verified with local knowledge or extrapolation. Please use the correct ISO date format as shown.
 
 `check_date:currency:XBT=yyyy-mm-dd` - You can reduce the scope of the information checked by using this tag. For example, if you had only checked the bitcoin tags. Please use the correct ISO date format as shown.
 
-You should verify all the present tags (if possible) when you are adding Bitcoin tags to an existing location.
+You should verify all the present tags (if possible) when you are adding bitcoin tags to an existing location.
 
 ### Legacy Tags
 
