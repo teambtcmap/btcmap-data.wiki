@@ -1,18 +1,18 @@
-# Frequently Asked Questions
+# Frequently Asked Questions 🙋‍♂️🙋‍♀️
 
 ## How do I add a Pay Button?
 
-Please contact hello@btcmap.org with your request.
+Please contact [hello@btcmap.org](mailto:hello@btcmap.org) with your request.
 
-This information is sensitive and cannot be held in OpenStreetMap. It requires BTC Map to verify this information and store it in the BTC Map database.
+This information is sensitive and cannot be stored in OpenStreetMap. It requires BTC Map to verify the information and store it in the BTC Map database.
 
 ## How long does it take to add a merchant?
 
-That depends on the current backlog and on how busy our community of volunteer Shadowy Suppertaggers is.
+That depends on the current backlog and how busy our community of volunteer Shadowy Suppertaggers are.
 
 You will have received a GitHub Issue ID when you submitted the form where you can check progress. [Here](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Alocation-submission) is a list of all open location submissions.
 
-You can jump the queue by adding the location yourself in OpenStreetMap. Instructions are [here](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions). If you do this, please comment on your Issue in GitHub so that we don't duplicate effort.
+You can jump the queue by adding the location yourself in OpenStreetMap. Instructions are [here](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions). If you do this, please comment on your issue in GitHub so that we don't duplicate effort.
 
 ## How long does is take to add a Community?
 
