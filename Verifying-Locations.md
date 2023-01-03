@@ -10,6 +10,8 @@ You can verify this in a number of ways:
 - contact via social media
 - send them an email
 
+Once a location has been verified you can update the [survey tags](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#verified-tags---more-information) on OpenStreetMap so that the location will have a [checkmark](https://github.com/teambtcmap/btcmap-data/wiki/Map-Legend#verified) visible on BTC Map.
+
 Below is an email template for the UK that you can use as a starting point and adapt it to contain correct information about your own local area.
 
 ---
