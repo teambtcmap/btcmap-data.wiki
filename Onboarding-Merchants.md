@@ -2,7 +2,7 @@
 
 - [Bitcoin for Local Business](https://bitcoinforlocalbusiness.com/)
 
-There are also a number of merchant solutions:
+There are also a number of merchant solutions to help vendors take payment in bitcoin and optionally convert to local fiat:
 
 * [Coinos](https://coinos.io/)
 * [IBEX Pay](https://www.ibexpay.io/)
