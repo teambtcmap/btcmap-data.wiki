@@ -9,3 +9,5 @@ There are also a number of merchant solutions to help vendors take payment in bi
 * [CoinCorner](https://www.coincorner.com/)
 * [Pouch](https://pouch.ph/)
 * [Galoy](https://galoy.io/)
+
+If you know of any other easy to use point-of-sale applications for new merchants please let us know!
