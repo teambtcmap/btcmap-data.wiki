@@ -10,7 +10,7 @@ This information is sensitive and cannot be stored in OpenStreetMap. It requires
 
 That depends on the current backlog and how busy our community of volunteer Shadowy Suppertaggers are.
 
-You will have received a GitHub Issue ID when you submitted the form where you can check progress. [Here](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Alocation-submission) is a list of all open location submissions.
+You will have received a GitHub Issue ID when you submitted the form where you can check progress, or you can reach out on our [Discord](https://discord.gg/wPqva83uzq). [Here](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Alocation-submission) is a list of all open location submissions.
 
 You can jump the queue by adding the location yourself in OpenStreetMap. Instructions are [here](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions). If you do this, please comment on your issue in GitHub so that we don't duplicate effort.
 
