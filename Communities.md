@@ -1,14 +1,16 @@
 BTC Map Communities are areas on the map, but they are also much more!
 
-They are hubs of activity that connect local plebs with each other and with local merchants. They provide focus for a community to help on-board new people and businesses to Bitcoin.
+They are hubs of activity that connect local bitcoiners with each other and with local merchants. They provide focus for a community to help onboard new people and businesses to bitcoin.
 
-You can add your add a community here: [Add Community](https://btcmap.org/communities/add).
+You can add your add a community [here](https://btcmap.org/communities/add). Other useful links are the communities [directory](https://btcmap.org/communities) and [leaderboard](https://btcmap.org/communities/leaderboard).
 
-## Community Responsibilities
+Bitcoin mapping communities maintain their local datasets and strive to have the most accurate information. Take ownership of your local data and help drive adoption. Bitcoin communities are the spark that ignites the movement. Join your friends and have fun!
 
-* Helping to on-board new plebs to Bitcoin
+## Community Responsibilities 🧡
 
-* Maintaining the merchants accepting bitcoin in your area. This means periodically [verifying](Verifying-Locations) merchant details and making sure they are up-to-date on OpenStreetMap.
+* Help to onboard new users to bitcoin
 
-* Helping to on-board new merchants to Bitcoin. We have a selection of resources here to help: [Onboarding Merchants](https://github.com/teambtcmap/btcmap-data/wiki/Onboarding-Merchants).
+* Maintain the merchants accepting bitcoin in your area. This means periodically [verifying](https://github.com/teambtcmap/btcmap-data/wiki/Verifying-Locations) merchant details and making sure they are up-to-date on OpenStreetMap. See [verified tags](https://github.com/teambtcmap/btcmap-data/wiki/Tagging-Instructions#verified-tags---more-information) and the [map legend](https://github.com/teambtcmap/btcmap-data/wiki/Map-Legend#verified) for more details.
+
+* Helping to onboard new merchants to bitcoin. We have a selection of resources here to help: [Onboarding Merchants](https://github.com/teambtcmap/btcmap-data/wiki/Onboarding-Merchants).
 
