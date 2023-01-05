@@ -19,5 +19,6 @@ There are a number of merchant solutions to help vendors take payment in bitcoin
 * [CoinCorner](https://www.coincorner.com/)
 * [Pouch](https://pouch.ph/)
 * [Galoy](https://galoy.io/)
+* [Strike](https://strike.me/)
 
 If you know of any other easy to use point-of-sale applications for new merchants please let us know!
