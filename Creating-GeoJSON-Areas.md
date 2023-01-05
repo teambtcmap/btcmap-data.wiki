@@ -24,4 +24,10 @@ This will create a very detailed polygon with potentially thousands of points de
 
 You can regenerate your polygon by changing the X, Y, Z values. All values should be equal. Depending on your area, values between 0.003 and 0.007 are a good place to start. You are looking for under 100 points ideally.
 
+
+## 4. Correct and verify your simplified polygon
+
+Use [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON created in step 3. This will normalise the GeoJSON into the proper format and verify it.
+
+
 This information was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
