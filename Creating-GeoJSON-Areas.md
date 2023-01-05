@@ -14,7 +14,7 @@ Go to [openstreetmap.org](https://www.openstreetmap.org/) and search for your ar
 
 Go to [polygons.openstreetmap.fr](http://polygons.openstreetmap.fr/) and enter the ID of the relation.
 
-Or just go directly to [http://polygons.openstreetmap.fr/?id=RELATIONID](http://polygons.openstreetmap.fr/?id=)
+Or just go directly to [http://polygons.openstreetmap.fr/?id=RELATIONID](http://polygons.openstreetmap.fr/?id=).
 
 This will create a very detailed polygon with potentially thousands of points depending on the geography of the area.
 
