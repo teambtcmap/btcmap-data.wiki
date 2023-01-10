@@ -31,7 +31,7 @@ Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON 
 
 ### 5. Remove whitespace
 
-Run the GeoJSON through a tool like [Code Beautify](https://codebeautify.org/remove-whitespace) to remove erroneous whitespaces.
+Run the GeoJSON through a tool like [Code Beautify - Remove Whitespace](https://codebeautify.org/remove-whitespace) or [Code Beautify - JSON Beautify/Minify](https://codebeautify.org/jsonviewer) to remove erroneous whitespaces.
 
 
 
