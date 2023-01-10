@@ -29,7 +29,7 @@ You can simplify your polygon by changing the X, Y, Z values. Set all values to 
 
 Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON created in Step 3. This will normalise the GeoJSON into the proper format and you can verify it visually.
 
-### 4. Remove any spaces
+### 5. Remove any spaces
 
 Run the GeoJSON through a tool like [Code Beautify](https://codebeautify.org/remove-whitespace) to remove erroneous white spaces.
 
