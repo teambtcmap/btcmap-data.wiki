@@ -37,6 +37,6 @@ Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org
 
 ### 6. Save & attach the file to the Issue
 
-Save and attach the file as `name.json` to the relevent [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+).
+Save and attach the file as `name.json` to the relevent [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. One of the admin team will then make the update in the DB.
 
 This information was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
