@@ -18,3 +18,7 @@
 - [Web developers are lightning app developers - Alby](https://blog.getalby.com/web-developers-are-lightning-app-developers/)
 - [Lightning Network Empowers Bitcoin To Become The Currency Of The Future - Forbes](https://www.forbes.com/sites/rogerhuang/2022/12/23/lightning-network-empowers-bitcoin-to-become-the-currency-of-the-future/?sh=4090bc55141d)
 - [BTC Map: mappare le attività che accettano pagamenti in bitcoin - Bitcoin for Freedom](https://bitcoinforfreedom.xyz/2023/01/06/btc-map-mappare-le-attivita-che-accettano-pagamenti-in-bitcoin/)
+
+## Songs 🎶
+
+- [Bitcoin Landslide - CARLA⚡️](https://twitter.com/thecryptoc0up1e/status/1613675892215250944?s=20)
