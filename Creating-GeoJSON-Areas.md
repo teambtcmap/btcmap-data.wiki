@@ -22,7 +22,9 @@ This will create a very detailed polygon with potentially thousands of points de
 
 ### 3. Create your simplified polygon
 
-You can simplify your polygon by changing the X, Y, Z values. Set all values to `0.001` and press Submit.
+You can simplify your polygon by changing the X, Y, Z values. Set all values to somewhere between `0.001` & `0.005` and press Submit.
+
+You are looking for no more than 150 points, but it's all dependent on the complexity of the poly you are working on.
 
 
 ### 4. Correct and verify your simplified polygon
@@ -33,6 +35,8 @@ Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON 
 
 Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org/jsonminifier) to remove erroneous whitespaces.
 
+### 6. Save & attach the file to the Issue
 
+Save and attach the file as `name.json` to the relevent [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+).
 
 This information was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
