@@ -6,9 +6,11 @@ Originally, these areas were simple rectangles but we are now moving to polygons
 
 ### 1. Find your area
 
-Go to [openstreetmap.org](https://www.openstreetmap.org/) and search for your area (town, city, country). On the left side and also in the URL you'll see the relation ID.
+Go to [openstreetmap.org](https://www.openstreetmap.org/) and search for your area (town, city, country). You'll see the relation ID on the left side and also in the URL .
 
 ![image](https://user-images.githubusercontent.com/87125117/210767370-67d33bb8-c298-4e09-91fe-b2b8817aed26.png)
+
+Whilst you're on this page grab the population data (`population` and `population:date`) under `Extra Tags'. We'll need it for the final step.
 
 ### 2. Create your detailed polygon
 
@@ -37,6 +39,10 @@ Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org
 
 ### 6. Save & attach the file to the Issue
 
-Save and attach the file as `name.json` to the relevent [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. One of the admin team will then make the update in the DB.
+Save and attach the file as `name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. Don't forget to add the population data.
 
-This information was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
+### 7. Fin
+
+One of the admin team will make the update in the BTC Map DB.
+
+Some of the information on this page was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
