@@ -12,6 +12,7 @@
 - [BOLT.FUN Legends of Lightning Pitch - Nathan Day](https://www.canva.com/design/DAFSsnNBZB0/zSwnN3krgzwonsq0K127xQ/view)
 - [BTCMap.org - secondl1ght - Adopting Bitcoin Day 2 - Solutions Stage](https://youtu.be/BzdKSgT17pQ)
 - [Legends Of Lightning: Global Adoption Finals 🧡](https://youtu.be/fCPf7m8f_9U?t=1h41m4s) (BTC Map content starts at 1:41:04)
+- [So much to look forward to in #Bitcoin in 2023. Here’s a look at our Top 10: - Natalie Brunell](https://twitter.com/natbrunell/status/1614025417010339840?s=20) (BTC Map content starts at 2:21)
 
 ## Blogs / Articles 🖋️
 
