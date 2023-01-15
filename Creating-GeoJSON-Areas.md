@@ -43,6 +43,6 @@ Save and attach the file as `name.json` to the relevant [Issue](https://github.c
 
 ### 7. Fin
 
-One of the admin team will make the update in the BTC Map DB.
+One of the Admin team will make the update in the BTC Map DB.
 
 Some of the information on this page was sourced from [this blog](https://peteris.rocks/blog/openstreetmap-administrative-boundaries-in-geojson/) by Pēteris Ņikiforovs.
