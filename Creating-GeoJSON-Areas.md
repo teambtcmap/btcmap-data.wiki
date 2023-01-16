@@ -37,11 +37,15 @@ Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON 
 
 Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org/jsonminifier) to remove erroneous whitespaces.
 
-### 6. Save & attach the file to the Issue
+### 6. Validate using GeoJSON linter
+
+Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the _Polygons and MultiPolygons should follow the right-hand rule_ error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file. At this point you can move onto the final step below.
+
+### 7. Save & attach the file to the Issue
 
 Save and attach the file as `name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. Don't forget to add the population data.
 
-### 7. Fin
+### 8. Fin
 
 One of the Admin team will make the update in the BTC Map DB.
 
