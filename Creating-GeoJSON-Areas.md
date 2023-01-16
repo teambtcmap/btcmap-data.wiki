@@ -33,13 +33,13 @@ You are looking for no more than 150 points, but it's all dependent on the compl
 
 Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON created in Step 3. This will normalise the GeoJSON into the proper format and you can verify it visually.
 
-### 5. Minify (remove whitespace)
-
-Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org/jsonminifier) to remove erroneous whitespaces.
-
-### 6. Validate using GeoJSON linter
+### 5. Validate using GeoJSON linter
 
 Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the _Polygons and MultiPolygons should follow the right-hand rule_ error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file. At this point you can move onto the final step below.
+
+### 6. Minify (remove whitespace)
+
+Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org/jsonminifier) to remove erroneous whitespaces.
 
 ### 7. Save & attach the file to the Issue
 
