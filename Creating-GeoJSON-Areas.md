@@ -34,11 +34,11 @@ You are looking for no more than 150 points, but it's all dependent on the compl
 
 ### 4. Validate using GeoJSON linter
 
-Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the _Polygons and MultiPolygons should follow the right-hand rule_ error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file. At this point you can move onto the final step below.
+Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the `Polygons and MultiPolygons should follow the right-hand rule` error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file.
 
-You may also need to remove the outer 2 layers, which are often superfolous.
+You may also need to remove the outer 2 layers, which are often superfluous.
 
-`
+`{"type":"GeometryCollection","geometries":[` and the ending `]}`.
 
 ### 5. Save & attach the file to the Issue
 
