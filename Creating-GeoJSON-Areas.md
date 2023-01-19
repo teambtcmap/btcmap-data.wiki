@@ -22,26 +22,25 @@ This will create a very detailed polygon with potentially thousands of points de
 
 ![image](https://user-images.githubusercontent.com/87125117/210771248-fbb39006-1208-4c14-849f-55ad3bcbae03.png)
 
+Click on the `GeoJSON` link on the top (most detailed) entry in the table and copy all the text to your clipboard.
+
 ### 3. Create your simplified polygon
 
-You can simplify your polygon by changing the X, Y, Z values. Set all values to somewhere between `0.001` & `0.005` and press Submit.
+Go to [https://mapshaper.org/](https://mapshaper.org/) and paste the text into the top area as directed, then click `import' and your area will be displayed.
+
+Noe click `Simplify` in the top right corner then click `Apply` in the pop up window. You will now see a slider that you can use to simplify
 
 You are looking for no more than 150 points, but it's all dependent on the complexity of the poly you are working on.
 
-
-### 4. Correct and verify your simplified polygon
-
-Go to [geojson.io](https://geojson.io/#new&map=2/0/20) and paste in the GeoJSON created in Step 3. This will normalise the GeoJSON into the proper format and you can verify it visually.
-
-### 5. Validate using GeoJSON linter
+### 4. Validate using GeoJSON linter
 
 Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the _Polygons and MultiPolygons should follow the right-hand rule_ error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file. At this point you can move onto the final step below.
 
-### 6. Minify (remove whitespace)
+You may also need to remove the outer 2 layers, which are often superfolous.
 
-Run the GeoJSON through [Code Beautify - JSON Minifier](https://codebeautify.org/jsonminifier) to remove erroneous whitespaces.
+`
 
-### 7. Save & attach the file to the Issue
+### 5. Save & attach the file to the Issue
 
 Save and attach the file as `name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. Don't forget to add the population data.
 
