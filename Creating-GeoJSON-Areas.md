@@ -44,7 +44,7 @@ You may also need to remove the outer 2 layers, which are often superfluous.
 
 Save and attach the file as `name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. Don't forget to add the population data.
 
-### 8. Fin
+### 6. Fin
 
 One of the Admin team will make the update in the BTC Map DB.
 
