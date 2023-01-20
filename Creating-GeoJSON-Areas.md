@@ -28,7 +28,7 @@ Click on the `GeoJSON` link on the top (most detailed) entry in the table and co
 
 Go to [https://mapshaper.org/](https://mapshaper.org/) and paste the text into the top area as directed, then click `import' and your area will be displayed.
 
-Noe click `Simplify` in the top right corner then click `Apply` in the pop up window. You will now see a slider that you can use to simplify
+Now click `Simplify` in the top right corner then click `Apply` in the pop up window. You will now see a slider that you can use to simplify
 
 You are looking for no more than 150 points, but it's all dependent on the complexity of the poly you are working on.
 
