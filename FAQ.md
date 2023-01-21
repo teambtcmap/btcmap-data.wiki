@@ -6,7 +6,7 @@ Please contact [hello@btcmap.org](mailto:hello@btcmap.org) with your request.
 
 This information is sensitive and cannot be stored in OpenStreetMap. It requires BTC Map to verify the information and store it in the BTC Map database.
 
-## How long does it take to add a merchant?
+## How long does it take to add a Merchant?
 
 That depends on the current backlog and how busy our community of volunteer Shadowy Suppertaggers are.
 
