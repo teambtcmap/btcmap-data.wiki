@@ -32,6 +32,8 @@ Now click `Simplify` in the top right corner then click `Apply` in the pop up wi
 
 You are looking for no more than 150 points, but it's all dependent on the complexity of the poly you are working on.
 
+When you are happy with the polygon you can export it as a GeoJSON.
+
 ### 4. Validate using GeoJSON linter
 
 Go to [geojsonlint.com](https://geojsonlint.com/) and paste your GeoJSON into the textarea. Click the blue **Test GeoJSON** button. Any errors that need to be fixed will display in a popup modal. Once the code is valid there will be no errors and the area will be displayed on the website. If you receive the `Polygons and MultiPolygons should follow the right-hand rule` error you can visit [this website](https://mapstertech.github.io/mapster-right-hand-rule-fixer/) to 'Rewind' and generate a new file.
