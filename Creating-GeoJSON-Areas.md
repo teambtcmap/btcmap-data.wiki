@@ -40,9 +40,9 @@ You may also need to remove the outer 2 layers, which are often superfluous.
 
 `{"type":"GeometryCollection","geometries":[` and the ending `]}`.
 
-### 5. Save & attach the file to the Issue
+### 5. Update the Issue
 
-Save and attach the file as `community-name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue.
+Either make a push to the [GH GeoJSON](https://github.com/teambtcmap/btcmap-data/tree/main/communities/GeoJSON) directory (preferred) and link to it from the [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) or save and attach the file as `community-name.json.txt` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+).
 
 Please also add `population` and `population:date` information for the area in question. Wikipedia is a usually a good source for this for larger areas. Sometimes OpenStreetMap has this information too. Otherwise, contact the community and ask!
 
