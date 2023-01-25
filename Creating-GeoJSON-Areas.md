@@ -10,8 +10,6 @@ Go to [openstreetmap.org](https://www.openstreetmap.org/) and search for your ar
 
 ![image](https://user-images.githubusercontent.com/87125117/210767370-67d33bb8-c298-4e09-91fe-b2b8817aed26.png)
 
-Whilst you're on this page grab the population data (`population` and `population:date`) under `Extra Tags'. We'll need it for the final step.
-
 ### 2. Create your detailed polygon
 
 Go to [polygons.openstreetmap.fr](http://polygons.openstreetmap.fr/) and enter the ID of the relation.
@@ -44,7 +42,9 @@ You may also need to remove the outer 2 layers, which are often superfluous.
 
 ### 5. Save & attach the file to the Issue
 
-Save and attach the file as `name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue. Don't forget to add the population data.
+Save and attach the file as `community-name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) and re-open that issue.
+
+Please also add `population` and `population:date` information for the area in question. Wikipedia is a usually a good source for this for larger areas. Sometimes OpenStreetMap has this information too. Otherwise, contact the community and ask!
 
 ### 6. Fin
 
