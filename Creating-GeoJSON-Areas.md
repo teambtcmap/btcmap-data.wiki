@@ -38,7 +38,7 @@ There are Wikipedia links for the area which should contain information about th
 
 ### 5. Update the Issue
 
-Either make a pull request to the [GH GeoJSON](https://github.com/teambtcmap/btcmap-data/tree/main/communities/GeoJSON) directory (preferred) and link to it from the [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+) OR save and attach the file as `community-name.json` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+).
+Save and attach the file as `community-name.geojson` to the relevant [Issue](https://github.com/teambtcmap/btcmap-data/issues?q=label%3Acommunity-submission+).
 
 ### 6. Fin
 
