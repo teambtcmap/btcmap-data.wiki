@@ -22,7 +22,7 @@ When you are happy with your polygon you can click on the blue **Copy to clipboa
 
 ![image](https://user-images.githubusercontent.com/85003930/215937227-19a15441-107a-4c5b-92b7-41a0aa2af15a.png)
 
-### 3. Validate using GeoJSON linter (optional)
+### 3. Validate using linter (optional)
 
 Your GeoJSON should be valid, but if you want to take an extra step and verify you can do this.
 
