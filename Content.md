@@ -1,6 +1,7 @@
 ## Podcasts 🎙️ 
 
 - [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
+- [Accept Bitcoin? Put Yourself on the Map with BTCMap! - Nathan Day](https://fountain.fm/episode/13678103262)
 
 ## Videos 📹 
 
