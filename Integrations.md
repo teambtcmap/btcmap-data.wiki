@@ -11,6 +11,7 @@
 - [Pouch](https://pouch.ph/)
 - [Bolt Card](https://www.boltcard.org/)
 - [Galoy](https://galoy.io/)
+- [Satimoto](https://satimoto.com/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
