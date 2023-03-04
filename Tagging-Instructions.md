@@ -24,6 +24,8 @@ Earn [badges](https://btcmap.org/badges), [sats](https://github.com/teambtcmap/b
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
+A video tutorial can be found [here](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html).
+
 ## Contributing
 
 Add new or update existing locations directly as you see fit or help with the backlog of submissions from the Noob Form at one of the links below:
