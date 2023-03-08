@@ -1,5 +1,6 @@
 **A collection of resources to help onboard new merchants with accepting bitcoin as payment. 🤝**
 
+* [BTC Map Stickers!](https://github.com/teambtcmap/btcmap-general/tree/main/design/stickers)
 * [Bitcoin for Local Business](https://bitcoinforlocalbusiness.com/)
 * [Bridge 2 Bitcoin](https://bridge2bitcoin.com/) - UK-focused.
 
@@ -14,6 +15,7 @@
 
 There are a number of merchant solutions to help vendors take payment in bitcoin and optionally convert to local fiat:
 
+* [Swiss Bitcoin Pay](https://swiss-bitcoin-pay.ch/)
 * [Coinos](https://coinos.io/)
 * [IBEX Pay](https://www.ibexpay.io/)
 * [CoinCorner](https://www.coincorner.com/)
