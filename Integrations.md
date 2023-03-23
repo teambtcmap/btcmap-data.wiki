@@ -12,6 +12,7 @@
 - [Bolt Card](https://www.boltcard.org/)
 - [Galoy](https://galoy.io/)
 - [Satimoto](https://satimoto.com/)
+- [Bitcoin Dashboard](https://bitcoin-primodata.streamlit.app/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
