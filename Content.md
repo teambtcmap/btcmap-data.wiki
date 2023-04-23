@@ -16,7 +16,7 @@
 - [So much to look forward to in #Bitcoin in 2023. Here’s a look at our Top 10: - Natalie Brunell](https://twitter.com/natbrunell/status/1614025417010339840?s=20) (BTC Map content starts at 2:21)
 - [Bitcoin ile Nerelerden Alışveriş Yapılır? 👉🏻 BTCMap’i Keşfedin – P2P #12](https://youtu.be/2orxuT57eCo)
 - [How do you know who accepts #bitcoin in El Salvador? 👀 Try these two maps/apps!](https://youtube.com/shorts/VaaHTjBnIPA)
-- [Bitcoin Kabul Eden İşletmeleri Keşfetmek 👉🏻 BTC Map | Bitcoin Lifestyle #8](https://www.youtube.com/watch?v=SmCTeBRODSA&t=8s)
+- [Bitcoin Kabul Eden İşletmeleri Keşfetmek 👉🏻 BTC Map | Bitcoin Lifestyle #8](https://www.youtube.com/watch?v=SmCTeBRODSA)
 
 ## Blogs / Articles 🖋️
 
