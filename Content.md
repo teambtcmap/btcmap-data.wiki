@@ -1,3 +1,6 @@
+## Art 🎨
+- [https://twitter.com/BitcoinEkasi/status/1654910073506869250?s=20](BTC Map painting on a merchant shop in South Africa ❤️)
+
 ## Podcasts 🎙️ 
 
 - [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
