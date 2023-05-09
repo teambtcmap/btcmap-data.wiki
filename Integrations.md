@@ -13,6 +13,7 @@
 - [Galoy](https://galoy.io/)
 - [Satimoto](https://satimoto.com/)
 - [Bitcoin Dashboard](https://bitcoin-primodata.streamlit.app/)
+- [BitLocal](https://www.bitlocal.app/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
