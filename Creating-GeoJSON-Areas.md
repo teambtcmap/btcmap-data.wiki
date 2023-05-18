@@ -1,6 +1,6 @@
 The BTC Map API uses [Areas](https://github.com/teambtcmap/btcmap-api/wiki/5.-Areas) to calculate stats for Communities and Countries.
 
-Originally, these areas were simple rectangles but we are now moving to polygons using the [GeoJSON](https://geojson.org/) format. All of the areas need tagging with these new polygons in order to provide more accurate data.
+Originally, these areas were simple rectangles but we have now moved to polygons using the [GeoJSON](https://geojson.org/) format. This provides much more accurate data.
 
 ## GeoJSON polygon creation process
 
