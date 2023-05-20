@@ -15,6 +15,7 @@
 - [Bitcoin Dashboard](https://bitcoin-primodata.streamlit.app/)
 - [BitLocal](https://www.bitlocal.app/)
 - [BTC Map Nostr Bot](https://github.com/BcnBitcoinOnly/btcmap-bot)
+- [Fedi](https://www.fedi.xyz/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
