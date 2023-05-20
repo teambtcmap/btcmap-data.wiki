@@ -14,6 +14,7 @@
 - [Satimoto](https://satimoto.com/)
 - [Bitcoin Dashboard](https://bitcoin-primodata.streamlit.app/)
 - [BitLocal](https://www.bitlocal.app/)
+- [BTC Map Nostr Bot](https://github.com/BcnBitcoinOnly/btcmap-bot)
 
 ### Featured on
 - [Alby](https://getalby.com/)
