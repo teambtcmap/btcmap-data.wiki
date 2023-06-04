@@ -21,6 +21,7 @@
 - [Bitcoin ile Nerelerden Alışveriş Yapılır? 👉🏻 BTCMap’i Keşfedin – P2P #12](https://youtu.be/2orxuT57eCo)
 - [How do you know who accepts #bitcoin in El Salvador? 👀 Try these two maps/apps!](https://youtube.com/shorts/VaaHTjBnIPA)
 - [Bitcoin Kabul Eden İşletmeleri Keşfetmek 👉🏻 BTC Map | Bitcoin Lifestyle #8](https://www.youtube.com/watch?v=SmCTeBRODSA)
+- [BTC Map : la map des bitcoiners](https://www.youtube.com/watch?v=cMJDdQx9jl8)
 
 ## Blogs / Articles 🖋️
 
