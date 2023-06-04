@@ -16,6 +16,7 @@
 - [BitLocal](https://www.bitlocal.app/)
 - [BTC Map Nostr Bot](https://github.com/BcnBitcoinOnly/btcmap-bot)
 - [Fedi](https://www.fedi.xyz/)
+- [Decouvre Bitcoin](https://decouvrebitcoin.fr/ambassadeurs/)
 
 ### Featured on
 - [Alby](https://getalby.com/)
