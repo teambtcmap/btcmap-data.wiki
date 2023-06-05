@@ -33,3 +33,4 @@
 ## Songs 🎶
 
 - [Bitcoin Landslide - CARLA⚡️](https://twitter.com/thecryptoc0up1e/status/1613675892215250944?s=20)
+- [Lemonade - Man Like Kweks](https://www.wavlake.com/track/6bd0bb3b-c59d-4224-bc98-e97f9c5edb29)
