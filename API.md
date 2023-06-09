@@ -1,1 +1,0 @@
-## Check out our [API Wiki](https://github.com/teambtcmap/btcmap-api/wiki) for documentation! 👨‍💻👩‍💻
